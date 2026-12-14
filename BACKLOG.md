@@ -4,6 +4,8 @@ Feature backlog for the LTT integrated system. Items are grouped by service. Sta
 
 ## Planned new microservices
 
+Detailed specs for each item live in [`docs/specs/`](docs/specs/README.md).
+
 ### 1. ltt-chat-db (MongoDB)
 Status: Todo
 
